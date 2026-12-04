@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El ascensor de Pepe y el tobogán mágico · Infografía de proceso</title>
+<style>
+@page{size:A4 portrait;margin:12mm}
+body{margin:0;background:#f7f5f0}
+#gt-infografia{--tinta:#1d2430;--suave:#4a5566;--fondo:#f7f5f0;--papel:#ffffff;--linea:#d9d4c7;
+ --deleg:#1f4e8c;--deleg-f:#e8eef8;--desc:#8a4b00;--desc-f:#fbf0e1;--disc:#5b2f8a;--disc-f:#f1eaf8;--dili:#1b6b3f;--dili-f:#e5f3ea;
+ --docente:#9c3a1e;--docente-f:#fbe9e3;--ia:#24566e;--ia-f:#e3eff4;--nota:#5a4a1a;--nota-f:#fdf7e3;--nota-b:#c9a227;
+ margin:0;background:var(--fondo);color:var(--tinta);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5}
+#gt-infografia, #gt-infografia *{box-sizing:border-box}
+#gt-infografia .hoja{max-width:820px;margin:0 auto;padding:24px 20px 32px;background:var(--papel)}
+#gt-infografia h1,#gt-infografia h2,#gt-infografia h3{line-height:1.2;margin:0}
+#gt-infografia h2{font-size:1.15rem;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+#gt-infografia h2 .n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--tinta);color:#fff;font-size:.8rem;flex:none}
+#gt-infografia section{margin:22px 0 0}
+#gt-infografia p{margin:0 0 8px}
+#gt-infografia .gt-cab{border-bottom:3px solid var(--tinta);padding-bottom:14px}
+#gt-infografia .id{font-size:.85rem;font-weight:700;letter-spacing:.06em;color:var(--suave)}
+#gt-infografia .titulo{display:flex;align-items:center;gap:14px;margin:4px 0 10px}
+#gt-infografia .titulo h1{font-size:2.1rem}
+#gt-infografia .titulo svg{flex:none}
+#gt-infografia .meta{display:flex;flex-wrap:wrap;gap:6px 8px;font-size:.85rem}
+#gt-infografia .chip{border:1px solid var(--linea);border-radius:999px;padding:3px 10px;background:#fff}
+#gt-infografia .modo{background:var(--tinta);color:#fff;border-color:var(--tinta);font-weight:700}
+#gt-infografia .subt{margin-top:8px;font-size:.9rem;color:var(--suave)}
+#gt-infografia .portada{margin:16px 0 0}
+#gt-infografia .portada img{display:block;width:100%;height:auto;border-radius:10px}
+#gt-infografia .partida{background:var(--fondo);border-radius:10px;padding:12px 14px;font-size:1.02rem}
+#gt-infografia .leyenda{display:flex;gap:14px;font-size:.82rem;margin:0 0 10px;flex-wrap:wrap}
+#gt-infografia .leyenda span{display:inline-flex;align-items:center;gap:6px}
+#gt-infografia .timeline{list-style:none;margin:0;padding:0;position:relative}
+#gt-infografia .timeline::before{content:"";position:absolute;left:21px;top:8px;bottom:8px;width:2px;background:var(--linea)}
+#gt-infografia .step{position:relative;display:flex;gap:12px;align-items:flex-start;margin:0 0 10px}
+#gt-infografia .step .ico{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:2px solid currentColor;background:#fff;z-index:1}
+#gt-infografia .step .caja{flex:1;border-radius:10px;padding:8px 12px;border-left:5px solid currentColor}
+#gt-infografia .step .rol{font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+#gt-infografia .step .txt{color:var(--tinta)}
+#gt-infografia .docente{color:var(--docente)}
+#gt-infografia .docente .caja{background:var(--docente-f)}
+#gt-infografia .ia{color:var(--ia)}
+#gt-infografia .ia .caja{background:var(--ia-f)}
+#gt-infografia .mixto{color:var(--disc)}
+#gt-infografia .mixto .caja{background:var(--disc-f)}
+#gt-infografia .bucle{font-size:.8rem;color:var(--suave);margin:2px 0 0}
+#gt-infografia .grid4{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#gt-infografia .card{border-radius:10px;padding:10px 12px;border-top:6px solid currentColor}
+#gt-infografia .card h3{font-size:1rem;margin-bottom:6px}
+#gt-infografia .card p{color:var(--tinta);font-size:.92rem}
+#gt-infografia .card .ens{font-size:.85rem;color:var(--nota);background:#fffdf5;border-left:3px solid var(--nota-b);padding:4px 8px;margin:6px 0 0;border-radius:0 6px 6px 0}
+#gt-infografia .card .ens b{font-size:.7rem;letter-spacing:.06em;text-transform:uppercase}
+#gt-infografia .d-deleg{color:var(--deleg);background:var(--deleg-f)}
+#gt-infografia .d-desc{color:var(--desc);background:var(--desc-f)}
+#gt-infografia .d-disc{color:var(--disc);background:var(--disc-f)}
+#gt-infografia .d-dili{color:var(--dili);background:var(--dili-f)}
+#gt-infografia .nota{background:var(--nota-f);border-left:5px solid var(--nota-b);border-radius:0 10px 10px 0;padding:10px 14px;color:var(--tinta)}
+#gt-infografia .nota .et{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--nota);margin-bottom:4px}
+#gt-infografia .prompt{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:.86rem;background:#fff;border:1px solid var(--linea);border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.65}
+#gt-infografia .m{padding:1px 3px;border-radius:3px}
+#gt-infografia .m-ctx{background:var(--deleg-f);border-bottom:2px solid var(--deleg)}
+#gt-infografia .m-tar{background:var(--desc-f);border-bottom:2px solid var(--desc)}
+#gt-infografia .m-for{background:var(--dili-f);border-bottom:2px solid var(--dili)}
+#gt-infografia .m-cri{background:var(--disc-f);border-bottom:2px solid var(--disc)}
+#gt-infografia .leyenda-p{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.8rem}
+#gt-infografia .leyenda-p span{display:inline-flex;align-items:center;gap:5px}
+#gt-infografia .sw{width:14px;height:10px;border-radius:2px;display:inline-block}
+#gt-infografia .dua{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#gt-infografia .dua .card{color:var(--tinta);background:var(--fondo);border-top-color:var(--tinta)}
+#gt-infografia .dua h3{font-size:.95rem}
+#gt-infografia .dua .mas{font-size:.84rem;color:var(--suave);border-top:1px dashed var(--linea);padding-top:6px;margin-top:6px}
+#gt-infografia .check{margin-top:10px;font-size:.9rem;display:flex;gap:8px;align-items:flex-start}
+#gt-infografia .marco{font-size:.8rem;color:var(--suave);margin-top:4px}
+#gt-infografia .res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#gt-infografia .dato{border:1px solid var(--linea);border-radius:10px;padding:10px;text-align:center}
+#gt-infografia .dato .v{font-size:1.15rem;font-weight:700}
+#gt-infografia .dato .l{font-size:.8rem;color:var(--suave)}
+#gt-infografia ol.pasos{margin:0;padding-left:22px}
+#gt-infografia ol.pasos li,#gt-infografia ul.comp li{margin:0 0 6px}
+#gt-infografia ul.comp{list-style:none;padding-left:0;margin:0}
+#gt-infografia ul.comp li{display:flex;gap:8px;align-items:flex-start}
+#gt-infografia ul.comp svg{flex:none;margin-top:3px}
+#gt-infografia .duo{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+#gt-infografia .gt-pie{margin-top:26px;border-top:2px solid var(--tinta);padding-top:10px;font-size:.8rem;color:var(--suave)}
+#gt-infografia .gt-pie p{margin:0 0 4px}
+@media (max-width:620px){#gt-infografia .grid4,#gt-infografia .dua,#gt-infografia .res,#gt-infografia .duo{grid-template-columns:1fr}#gt-infografia .titulo h1{font-size:1.6rem}}
+@media print{body{background:#fff}
+#gt-infografia{background:#fff;font-size:10pt;line-height:1.32}
+#gt-infografia .hoja{max-width:none;padding:0}
+#gt-infografia .subt,#gt-infografia .bucle,#gt-infografia .portada{display:none}
+#gt-infografia section{margin-top:9px}
+#gt-infografia h2{margin-bottom:5px;font-size:11.5pt;break-after:avoid}
+#gt-infografia .titulo h1{font-size:19pt}
+#gt-infografia .titulo svg{width:36px;height:36px}
+#gt-infografia .gt-cab{padding-bottom:7px}
+#gt-infografia .step{margin-bottom:4px}
+#gt-infografia .step .ico{width:32px;height:32px}
+#gt-infografia .timeline::before{left:15px}
+#gt-infografia .step .caja{padding:4px 9px}
+#gt-infografia .card{padding:6px 9px}
+#gt-infografia .card p,#gt-infografia .dua p{font-size:9.5pt}
+#gt-infografia .card .ens{font-size:8.8pt}
+#gt-infografia .prompt{font-size:8.6pt;line-height:1.45;padding:6px 9px;margin:5px 0}
+#gt-infografia .partida,#gt-infografia .nota{padding:6px 10px}
+#gt-infografia .grid4,#gt-infografia .dua,#gt-infografia .res{gap:6px}
+#gt-infografia .dato{padding:5px}
+#gt-infografia .card,#gt-infografia .step,#gt-infografia .dato,#gt-infografia .nota,#gt-infografia .prompt,#gt-infografia .dua,#gt-infografia .res{break-inside:avoid}
+#gt-infografia .gt-pie{margin-top:8px;padding-top:5px;font-size:8pt}
+#gt-infografia,#gt-infografia *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div id="gt-infografia"><div class="hoja">
+
+<div class="gt-cab">
+  <div class="id">BANCO DE TAREAS · INFOGRAFÍA DE PROCESO</div>
+  <div class="titulo">
+    <svg width="54" height="54" viewBox="0 0 54 54" role="img" aria-label="Icono de un ascensor con una flecha hacia arriba">
+      <rect x="1" y="1" width="52" height="52" rx="10" fill="#1d2430" style="fill:#1d2430"/>
+      <rect x="15" y="11" width="24" height="32" rx="3" fill="none" stroke="#ffffff" stroke-width="3" style="fill:none;stroke:#ffffff;stroke-width:3"/>
+      <path d="M27 17l-7 9h14z" fill="#ffffff" style="fill:#ffffff"/>
+      <rect x="21" y="30" width="12" height="9" rx="2" fill="#ffffff" style="fill:#ffffff"/>
+    </svg>
+    <h1>El ascensor de Pepe y el tobogán mágico</h1>
+  </div>
+  <div class="meta">
+    <span class="chip"><b>Docente:</b> Elena Velasco Fernández de Bobadilla</span>
+    <span class="chip"><b>Etapa:</b> Primaria · 2.º</span>
+    <span class="chip"><b>Área:</b> Matemáticas · resta con llevadas</span>
+    <span class="chip"><b>Línea:</b> a) Aula · con adaptación d)</span>
+    <span class="chip"><b>Partida:</b> material propio previo</span>
+    <span class="chip"><b>Herramientas:</b> NotebookLM, Google AI Studio y Gemini</span>
+    <span class="chip modo">Modo: Aumentación</span>
+  </div>
+  <p class="subt">Un vídeo animado y narrado de minuto y medio que cuenta, con la historia de Pepe, cómo se resta con llevadas.</p>
+</div>
+
+<figure class="portada"><img src="data:image/png;base64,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" width="1200" height="630" alt="Ilustración: un edificio con plantas numeradas del 1 al 5, una cabina de ascensor que sube y un tobogán por el que baja un 1, sobre fondo verde. Texto: Ficha IA, 2.º, El ascensor de Pepe, vídeo para restar con llevadas."></figure>
+
+<section id="partida">
+  <h2><span class="n">1</span>El punto de partida</h2>
+  <div class="partida">Elena ya enseñaba la resta con llevadas con una historia: Pepe sube en un ascensor que solo puede subir para contar la diferencia, y un tobogán mágico devuelve la decena prestada. Quería un vídeo que hiciera visible ese procedimiento y lo volviera menos abstracto, para que el alumnado entienda la llevada y no se limite a memorizarla.</div>
+</section>
+
+<section id="flujo">
+  <h2><span class="n">2</span>El flujo, paso a paso</h2>
+  <div class="leyenda"><span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5" r="3" fill="#9c3a1e" style="fill:#9c3a1e"/><path d="M2 15c0-4 3-6 6-6s6 2 6 6z" fill="#9c3a1e" style="fill:#9c3a1e"/></svg> Docente</span><span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="10" rx="2" fill="#24566e" style="fill:#24566e"/><circle cx="6" cy="8" r="1.4" fill="#fff" style="fill:#fff"/><circle cx="10" cy="8" r="1.4" fill="#fff" style="fill:#fff"/></svg> IA</span><span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8a5 5 0 0 1 9-3M13 8a5 5 0 0 1-9 3" stroke="#5b2f8a" stroke-width="2" fill="none" style="fill:none;stroke:#5b2f8a;stroke-width:2"/><path d="M12 2v3H9M4 14v-3h3" stroke="#5b2f8a" stroke-width="2" fill="none" style="fill:none;stroke:#5b2f8a;stroke-width:2"/></svg> Docente e IA, en varias vueltas</span></div>
+  <ol class="timeline">
+    <li class="step docente"><div class="ico"><svg width="22" height="22" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5" r="3" fill="#9c3a1e" style="fill:#9c3a1e"/><path d="M2 15c0-4 3-6 6-6s6 2 6 6z" fill="#9c3a1e" style="fill:#9c3a1e"/></svg></div><div class="caja"><div class="rol">Paso 1 · Docente</div><div class="txt"><b>Aporta</b> su método, la historia de Pepe y sus materiales, y escribe la narración.</div></div></li>
+    <li class="step ia"><div class="ico"><svg width="22" height="22" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="10" rx="2" fill="#24566e" style="fill:#24566e"/><circle cx="6" cy="8" r="1.4" fill="#fff" style="fill:#fff"/><circle cx="10" cy="8" r="1.4" fill="#fff" style="fill:#fff"/></svg></div><div class="caja"><div class="rol">Paso 2 · IA</div><div class="txt"><b>Explora</b> propuestas audiovisuales y pone voz a la narración (NotebookLM y Google AI Studio).</div></div></li>
+    <li class="step mixto"><div class="ico"><svg width="22" height="22" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8a5 5 0 0 1 9-3M13 8a5 5 0 0 1-9 3" stroke="#5b2f8a" stroke-width="2" fill="none" style="fill:none;stroke:#5b2f8a;stroke-width:2"/><path d="M12 2v3H9M4 14v-3h3" stroke="#5b2f8a" stroke-width="2" fill="none" style="fill:none;stroke:#5b2f8a;stroke-width:2"/></svg></div><div class="caja"><div class="rol">Paso 3 · Docente ↔ IA</div><div class="txt"><b>Revisa</b> el guion y monta el vídeo sincronizando imagen y audio (Gemini).</div></div></li>
+    <li class="step mixto"><div class="ico"><svg width="22" height="22" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8a5 5 0 0 1 9-3M13 8a5 5 0 0 1-9 3" stroke="#5b2f8a" stroke-width="2" fill="none" style="fill:none;stroke:#5b2f8a;stroke-width:2"/><path d="M12 2v3H9M4 14v-3h3" stroke="#5b2f8a" stroke-width="2" fill="none" style="fill:none;stroke:#5b2f8a;stroke-width:2"/></svg></div><div class="caja"><div class="rol">Paso 4 · Docente ↔ IA</div><div class="txt"><b>Comprueba</b> las cuentas, la claridad, la naturalidad de la voz y la sincronización, y pide mejoras hasta que encaja con su grupo.</div><p class="bucle">Pide → revisa → corrige → vuelve a pedir. Así funciona la Aumentación.</p></div></li>
+    <li class="step docente"><div class="ico"><svg width="22" height="22" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5" r="3" fill="#9c3a1e" style="fill:#9c3a1e"/><path d="M2 15c0-4 3-6 6-6s6 2 6 6z" fill="#9c3a1e" style="fill:#9c3a1e"/></svg></div><div class="caja"><div class="rol">Paso 5 · Docente</div><div class="txt"><b>Lo usa en clase</b>, parándolo y repitiéndolo durante la explicación.</div></div></li>
+  </ol>
+</section>
+
+<section id="cuatro-d">
+  <h2><span class="n">3</span>Las 4D en este caso</h2>
+  <div class="grid4">
+    <div class="card d-deleg"><h3>Delegación</h3>
+      <p>El método, la historia de Pepe, la narración y las decisiones pedagógicas son suyos. La IA elabora el vídeo y sincroniza imagen y audio.</p>
+      <p class="ens"><b>Qué nos enseña</b><br>Si la historia ya funciona en tu aula, la IA solo tiene que contarla mejor.</p></div>
+    <div class="card d-desc"><h3>Descripción</h3>
+      <p>Le dio sus materiales de referencia, el procedimiento matemático, el vocabulario de clase y los requisitos visuales, narrativos y didácticos del vídeo.</p>
+      <p class="ens"><b>Qué nos enseña</b><br>Darle tu vocabulario de clase evita que la IA explique «a su manera».</p></div>
+    <div class="card d-disc"><h3>Discernimiento</h3>
+      <p>Revisó la corrección matemática, la claridad, la voz y que las animaciones cuadraran con lo que se dice, y pidió mejoras hasta ajustarlo al nivel.</p>
+      <p class="ens"><b>Qué nos enseña</b><br>En un vídeo de matemáticas, una animación desfasada enseña un error.</p></div>
+    <div class="card d-dili"><h3>Diligencia</h3>
+      <p>Documentó el papel de la IA, supervisó el resultado y respetó la autoría de los materiales. Sin datos del alumnado.</p>
+      <p class="ens"><b>Qué nos enseña</b><br>Lo que se publica es tuyo, aunque lo haya montado la IA.</p></div>
+  </div>
+</section>
+
+<section id="prompt">
+  <h2><span class="n">4</span>Cómo pedirlo</h2>
+  <div class="nota">
+    <span class="et">Si lo pruebas tú · nota didáctica</span>
+    <p>La ficha no recoge el prompt literal. Esta plantilla está hecha con lo que cuenta en su Descripción, como punto de partida:</p>
+    <div class="prompt">
+      <span class="m m-ctx">Soy docente de 2.º de Primaria. Te adjunto cómo explico en clase la resta con llevadas: Pepe sube en un ascensor que solo sube y un tobogán devuelve la decena.</span>
+      <span class="m m-tar">Propón un vídeo animado y narrado que cuente ese procedimiento paso a paso con la historia de Pepe.</span>
+      <span class="m m-for">Menos de dos minutos, con colores para unidades y decenas, textos breves en pantalla y transcripción.</span>
+      <span class="m m-cri">Usa solo el vocabulario que te paso, sin otros métodos de resta. Las cuentas deben ser correctas y la animación tiene que ir a la vez que la voz.</span>
+    </div>
+    <div class="leyenda-p">
+      <span><i class="sw" style="background:#1f4e8c"></i>Contexto</span>
+      <span><i class="sw" style="background:#8a4b00"></i>Tarea</span>
+      <span><i class="sw" style="background:#1b6b3f"></i>Formato</span>
+      <span><i class="sw" style="background:#5b2f8a"></i>Criterios</span>
+    </div>
+  </div>
+</section>
+
+<section id="dua">
+  <h2><span class="n">5</span>Para todo el alumnado (DUA)</h2>
+  <div class="dua">
+    <div class="card"><h3>Implicación</h3><p>Un personaje que el grupo ya conoce, con preguntas, exclamaciones y conteo con los dedos para participar mientras se ve.</p></div>
+    <div class="card"><h3>Representación</h3><p>Voz, números, textos, transcripción, colores y la animación del ascensor y el tobogán. Se puede parar y repetir.</p></div>
+    <div class="card"><h3>Acción y expresión</h3><p>Después resuelven y explican otras restas contando con los dedos, verbalizando los pasos, dibujando o con el ascensor de su material de apoyo.</p></div>
+  </div>
+  <div class="check">
+    <svg width="18" height="18" viewBox="0 0 18 18" role="img" aria-label="Comprobado"><rect width="18" height="18" rx="4" fill="#1b6b3f" style="fill:#1b6b3f"/><path d="M4 9l3.5 3.5L14 6" stroke="#fff" stroke-width="2.2" fill="none" style="fill:none;stroke:#fff;stroke-width:2.2"/></svg>
+    <span><b>Comprobado: sí.</b> Mantiene el objetivo de comprender y aplicar la resta con llevadas, sin rebajar la exigencia ni infantilizar.</span>
+  </div>
+  <p class="marco">Marco citado en la ficha: Decreto 101/2023, de 9 de mayo (arts. 4.d y 7). Comprobar en BOJA.</p>
+</section>
+
+<section id="resultado">
+  <h2><span class="n">6</span>Resultado</h2>
+  <div class="res">
+    <div class="dato"><div class="v">1 min 36 s</div><div class="l">de vídeo</div></div>
+    <div class="dato"><div class="v">Varias vueltas</div><div class="l">de mejora con la IA</div></div>
+    <div class="dato"><div class="v">Parar y repetir</div><div class="l">durante la explicación</div></div>
+  </div>
+</section>
+
+<div class="duo">
+<section id="pruebalo">
+  <h2><span class="n">7</span>Pruébalo tú</h2>
+  <div class="nota">
+    <span class="et">Nota didáctica</span>
+    <ol class="pasos">
+      <li>Parte de una explicación que ya te funcione en el aula.</li>
+      <li>Dale a la IA tu historia, tus materiales y tu vocabulario de clase.</li>
+      <li>Revisa cuentas, voz y sincronización antes de usarlo.</li>
+    </ol>
+  </div>
+</section>
+<section id="comprueba">
+  <h2><span class="n">8</span>Antes de usarlo, comprueba</h2>
+  <ul class="comp">
+    <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="3" fill="none" stroke="#1d2430" stroke-width="2" style="fill:none;stroke:#1d2430;stroke-width:2"/></svg>Que el método del tobogán es el que se trabaja en tu ciclo.</li>
+    <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="3" fill="none" stroke="#1d2430" stroke-width="2" style="fill:none;stroke:#1d2430;stroke-width:2"/></svg>Que el vídeo se ve en la red y los equipos del centro.</li>
+    <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="3" fill="none" stroke="#1d2430" stroke-width="2" style="fill:none;stroke:#1d2430;stroke-width:2"/></svg>Que la transcripción coincide con lo que dice la voz.</li>
+    <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="3" fill="none" stroke="#1d2430" stroke-width="2" style="fill:none;stroke:#1d2430;stroke-width:2"/></svg>Que tienes a mano el ascensor de apoyo para la parte manipulativa.</li>
+  </ul>
+</section>
+</div>
+
+<div class="gt-pie">
+  <p>El ascensor de Pepe y el tobogán mágico · Grupo de Trabajo "IA en la práctica docente", CEIP San Fernando, curso 2026/2027 · CC BY-NC-SA 4.0. Basado en el marco AI Fluency de R. Dakan y J. Feller (con Anthropic), CC BY-NC-SA 4.0. Elaborado con apoyo de IA generativa; contenido revisado por el profesorado autor.</p>
+  <p><b>Autoría de la actividad:</b> Elena Velasco Fernández de Bobadilla</p>
+</div>
+
+</div></div>
+</body>
+</html>
